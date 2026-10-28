@@ -11,3 +11,5 @@ curl -X POST "$DEPLOY_HOOK" \
 
 echo "✅ Vercel deploy hook triggered."
 echo "🛰️   Your AiKre8tive interface is deploying now..."
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=.vercel_deploy.sh
